@@ -5,6 +5,11 @@
 <!-- badges: end -->
 
 
+> [!NOTE]
+> **PROGENy is an approved [de.NBI](https://www.denbi.de/) service.**
+> Your feedback matters! Please help us improve by taking our
+> [short user survey](https://www.surveymonkey.de/r/denbi-service?sc=hd-hub&tool=progeny).
+
 ## Overview
 
 PROGENy is resource that leverages a large compendium of publicly available
